@@ -1,0 +1,12 @@
+[package]
+name = "shortest-color-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI for shortest-color — convert CSS colors to their shortest representation"
+license = "MIT"
+repository = "https://github.com/rostislavnagimov/shortest-color-cli"
+keywords = ["color", "css", "hex", "cli", "tool"]
+categories = ["command-line-utilities", "web-programming"]
+
+[dependencies]
+shortest-color = "0.1.4"
